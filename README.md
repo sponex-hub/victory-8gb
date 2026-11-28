@@ -1,24 +1,25 @@
-# VIctory fork
+# VIctory 8GB build
 
-**As of 27 November 2026 this repository is based on
+A build of VIctory for **8 GB NVIDIA cards** (tested on an RTX 5060 8 GB). What it adds:
+
+- **Opening-cutscene fix.** On an 8 GB card the title's textures do not fit inside the memory Windows gives the
+  game, so faces and interiors in the opening cutscene drew black. A texture limit above the card's budget
+  (`VICTORY_TEXTURE_ROOM_PERCENT`, now up to 200) lets them load. See [docs/8gb-card-build.md](docs/8gb-card-build.md).
+- **Mouse and keyboard play.** The mouse drives look and aim, left button shoots, right button aims.
+- **Launchers** (`launchers/`): fast play with DLSS and 4x frame generation, a cutscene launcher, and a logged one.
+- **About 1 minute of start-up compiling instead of 5-7**, and the water light, light estimate and thread tuning
+  switched on.
+
+Known problems and measured numbers are in [docs/8gb-card-build.md](docs/8gb-card-build.md).
+
+## Credits and licence
+
+This project is free software under the GPL-3.0 (see `LICENSE`). It is built on
 [VIctory-NVIDIA](https://github.com/trustno1-coder/VIctory-NVIDIA) by
-[trustno1-coder](https://github.com/trustno1-coder).** Its tree at commit
-`959dcaf` replaces this fork's own line of work.
-
-**Why.** On the PC this fork was developed on (GeForce RTX 4070, 32 GB of
-RAM), VIctory-NVIDIA runs the title clearly better. In a 25-minute play
-session at 2560x1440 it averaged about 17 frames a second in the open world
-and took about half the frame time of this fork's last code in the busiest
-scenes, which averaged about 10 frames a second at a lower render size. The
-two sessions did not cover the same scenes, so these are not a controlled
-comparison; the gap was large enough to settle the choice. This fork
-therefore stops its own line and builds on VIctory-NVIDIA from now on.
-
-**Credit.** Everything below this section, and the code in this repository,
-is the work of trustno1-coder and the contributors to VIctory-NVIDIA (see that
-repository's history and the Credits section further down), built on
-[VIctory](https://github.com/Marvisak/VIctory) by Marvisak and its
-contributors. Thank you.
+[trustno1-coder](https://github.com/trustno1-coder) and its contributors (tree at commit `959dcaf`, and this fork's
+earlier work at commit `2eade68` of [fxceless/victory-fork](https://github.com/fxceless/victory-fork)), which are
+built on [VIctory](https://github.com/Marvisak/VIctory) by Marvisak and its contributors. The GPL requires these
+credits to stay; thank you to all of them. The sections below are those projects' own documentation.
 
 **What differs here from VIctory-NVIDIA.**
 
