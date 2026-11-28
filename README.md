@@ -37,7 +37,9 @@ cd victory-8gb
 cargo build --release -p victory   # a few minutes
 ```
 
-Then copy the files in `launchers/` next to `game_scarlett_master.exe` (the folder layout they expect is
+**Easiest:** open `package/` and double-click `build.cmd` (it builds everything), then follow `package/README.txt`: copy `dist\` next to the game and double-click `Play.exe`.
+
+Or the manual way: copy the files in `launchers/` next to `game_scarlett_master.exe` (the folder layout they expect is
 `<game folder>\victory-rtx-local\nvidia-source` = this repository) and start:
 
 - `Play-Victory-FrameGen.cmd`: fast play (DLSS + frame generation).
