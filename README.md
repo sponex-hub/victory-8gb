@@ -12,6 +12,20 @@ A build of VIctory for **8 GB NVIDIA cards** (tested on an RTX 5060 8 GB). What 
 
 Known problems and measured numbers are in [docs/8gb-card-build.md](docs/8gb-card-build.md). Reference notes from the projects this is built on (every `VICTORY_*` switch, background): [docs/upstream-README.md](docs/upstream-README.md).
 
+## What it looks like
+
+**Opening cutscene, before and after the fix** (left: normal settings on an 8 GB card, the faces' textures are still
+waiting for memory; right: the cutscene launcher):
+
+![Before and after: police station and baby](docs/screenshots/police-station-and-baby.jpg)
+
+**Water** with the water light fix on:
+
+![Water](docs/screenshots/water.jpg)
+
+Screenshots are the game's own output at the Series S profile (1280x720 internal), saved from this build. Frame
+generation shows about 70-100 fps on screen from about 17-25 rendered; see [docs/8gb-card-build.md](docs/8gb-card-build.md).
+
 ## Quick start
 
 You need your own copy of the game (a dump folder containing `game_scarlett_master.exe`) and Rust (`rustup`).
