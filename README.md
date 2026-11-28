@@ -24,8 +24,7 @@ cargo build --release -p victory   # a few minutes
 ```
 
 Then copy the files in `launchers/` next to `game_scarlett_master.exe` (the folder layout they expect is
-`<game folder>ictory-rtx-local
-vidia-source` = this repository) and start:
+`<game folder>\victory-rtx-local\nvidia-source` = this repository) and start:
 
 - `Play-Victory-FrameGen.cmd`: fast play (DLSS + frame generation).
 - `Play-Victory-Cutscene.cmd`: for the opening cutscene (faces and interiors load; no DLSS or frame generation).
