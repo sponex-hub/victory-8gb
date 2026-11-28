@@ -12,14 +12,10 @@ A build of VIctory for **8 GB NVIDIA cards** (tested on an RTX 5060 8 GB). What 
 
 Known problems and measured numbers are in [docs/8gb-card-build.md](docs/8gb-card-build.md).
 
-## Credits and licence
+## Licence
 
-This project is free software under the GPL-3.0 (see `LICENSE`). It is built on
-[VIctory-NVIDIA](https://github.com/trustno1-coder/VIctory-NVIDIA) by
-[trustno1-coder](https://github.com/trustno1-coder) and its contributors (tree at commit `959dcaf`, and this fork's
-earlier work at commit `2eade68` of [fxceless/victory-fork](https://github.com/fxceless/victory-fork)), which are
-built on [VIctory](https://github.com/Marvisak/VIctory) by Marvisak and its contributors. The GPL requires these
-credits to stay; thank you to all of them. The sections below are those projects' own documentation.
+GPL-3.0 (see `LICENSE`). Built on [VIctory](https://github.com/Marvisak/VIctory) and its forks; full credits in
+[CREDITS.md](CREDITS.md).
 
 **What differs here from VIctory-NVIDIA.**
 
