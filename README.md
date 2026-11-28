@@ -12,6 +12,24 @@ A build of VIctory for **8 GB NVIDIA cards** (tested on an RTX 5060 8 GB). What 
 
 Known problems and measured numbers are in [docs/8gb-card-build.md](docs/8gb-card-build.md).
 
+## Quick start
+
+You need your own copy of the game (a dump folder containing `game_scarlett_master.exe`) and Rust (`rustup`).
+
+```powershell
+git clone https://github.com/sponex-hub/victory-8gb
+cd victory-8gb
+.\Get-NVIDIA-DLSS.cmd              # once: NVIDIA's DLSS and frame generation files, about 70 MB
+cargo build --release -p victory   # a few minutes
+```
+
+Then copy the files in `launchers/` next to `game_scarlett_master.exe` (the folder layout they expect is
+`<game folder>ictory-rtx-local
+vidia-source` = this repository) and start:
+
+- `Play-Victory-FrameGen.cmd`: fast play (DLSS + frame generation).
+- `Play-Victory-Cutscene.cmd`: for the opening cutscene (faces and interiors load; no DLSS or frame generation).
+
 ## Licence
 
 GPL-3.0 (see `LICENSE`). Built on [VIctory](https://github.com/Marvisak/VIctory) and its forks; full credits in
@@ -125,7 +143,7 @@ repository's history, with its own credits in the README of that commit.
 **The easy way: one file, nothing to build**
 
 1. Download `victory.exe` from the
-   [latest release](https://github.com/trustno1-coder/VIctory-NVIDIA/releases/latest).
+   [latest release](https://github.com/sponex-hub/victory-8gb/releases/latest).
 2. Put it into the folder of **your own dump** of the title's Xbox Series
    build v1.0.2.1, next to `game_scarlett_master.exe`.
 3. Double-click it. Windows may say the publisher is unknown (the file is not
@@ -155,8 +173,8 @@ Install [Rust](https://rustup.rs) and the
 with "Desktop development with C++", then in PowerShell:
 
 ```powershell
-git clone https://github.com/trustno1-coder/VIctory-NVIDIA
-cd VIctory-NVIDIA
+git clone https://github.com/sponex-hub/victory-8gb
+cd victory-8gb
 .\Get-NVIDIA-DLSS.cmd
 powershell -ExecutionPolicy Bypass -File scripts\play-nvidia.ps1 -Exe 'D:\Games\MyDump\game_scarlett_master.exe'
 ```
@@ -354,8 +372,8 @@ title's Xbox Series build v1.0.2.1 (the folder with
 `game_scarlett_master.exe`).
 
 ```powershell
-git clone https://github.com/trustno1-coder/VIctory-NVIDIA
-cd VIctory-NVIDIA
+git clone https://github.com/sponex-hub/victory-8gb
+cd victory-8gb
 copy victory.example.toml victory.toml      # then set game_dir to your dump's folder, outside this one
 .\Get-NVIDIA-DLSS.cmd                        # once: NVIDIA's DLSS and frame generation files, about 70 MB
 scripts\play-nvidia.ps1 -Exe 'D:\Games\MyDump\game_scarlett_master.exe'
