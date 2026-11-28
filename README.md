@@ -26,6 +26,8 @@ waiting for memory; right: the cutscene launcher):
 Screenshots are the game's own output at the Series S profile (1280x720 internal), saved from this build. Frame
 generation shows about 70-100 fps on screen from about 17-25 rendered; see [docs/8gb-card-build.md](docs/8gb-card-build.md).
 
+**New here? Read the [install guide](docs/INSTALL.md)** (step by step, with troubleshooting).
+
 ## Quick start
 
 You need your own copy of the game (a dump folder containing `game_scarlett_master.exe`) and Rust (`rustup`).
