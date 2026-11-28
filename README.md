@@ -142,8 +142,7 @@ repository's history, with its own credits in the README of that commit.
 
 **The easy way: one file, nothing to build**
 
-1. Download `victory.exe` from the
-   [latest release](https://github.com/sponex-hub/victory-8gb/releases/latest).
+1. Get `victory.exe`: no prebuilt release is published yet, so build it (see "Quick start" at the top).
 2. Put it into the folder of **your own dump** of the title's Xbox Series
    build v1.0.2.1, next to `game_scarlett_master.exe`.
 3. Double-click it. Windows may say the publisher is unknown (the file is not
